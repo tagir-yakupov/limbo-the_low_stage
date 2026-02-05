@@ -1,0 +1,78 @@
+{
+  "records": [
+    {
+      "player_name": "Игрок1",
+      "score": 48,
+      "percentage": 100.0,
+      "level": 6,
+      "time_taken": 125.3,
+      "date": "2024-01-15 14:30:00"
+    },
+    {
+      "player_name": "Игрок2",
+      "score": 42,
+      "percentage": 87.5,
+      "level": 6,
+      "time_taken": 110.5,
+      "date": "2024-01-15 15:20:00"
+    },
+    {
+      "player_name": "afff",
+      "score": 31,
+      "percentage": 64.58333333333334,
+      "level": 6,
+      "time_taken": 26.986992835998535,
+      "date": "2026-02-03 14:44:09"
+    },
+    {
+      "player_name": "tagir",
+      "score": 15,
+      "percentage": 31.25,
+      "level": 6,
+      "time_taken": 21.537756204605103,
+      "date": "2026-02-03 17:15:58"
+    },
+    {
+      "player_name": "tagir",
+      "score": 14,
+      "percentage": 29.166666666666668,
+      "level": 6,
+      "time_taken": 20.292493104934692,
+      "date": "2026-02-03 15:33:05"
+    },
+    {
+      "player_name": "tagir",
+      "score": 11,
+      "percentage": 22.916666666666664,
+      "level": 6,
+      "time_taken": 13.798564195632935,
+      "date": "2026-02-03 17:07:48"
+    },
+    {
+      "player_name": "waaa",
+      "score": 10,
+      "percentage": 20.833333333333336,
+      "level": 6,
+      "time_taken": 26.80754780769348,
+      "date": "2026-02-03 14:57:09"
+    },
+    {
+      "player_name": "shamil",
+      "score": 9,
+      "percentage": 18.75,
+      "level": 6,
+      "time_taken": 16.720393896102905,
+      "date": "2026-02-03 14:56:24"
+    },
+    {
+      "player_name": "tagir",
+      "score": 8,
+      "percentage": 16.666666666666664,
+      "level": 6,
+      "time_taken": 13.086282968521118,
+      "date": "2026-02-03 16:41:51"
+    }
+  ],
+  "best_score": 48,
+  "best_percentage": 100.0
+}
